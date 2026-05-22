@@ -24,7 +24,8 @@ A complete, production-ready social media web application built as a **CodeAlpha
       <sub><b>Posts & Interaction</b></sub>
     </td>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/faccfa7e-a29e-4690-94a6-28fc94a2ae33" width="360"/><br/>
+     <img width="1550" height="881" alt="WhatsApp Image 2026-05-22 at 11 53 41 AM" src="https://github.com/user-attachments/assets/375cc52c-714b-4d09-90ed-db774e0d368d" />
+<br/>
       <sub><b>User Profile</b></sub>
     </td>
   </tr>
